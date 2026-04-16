@@ -1,0 +1,15 @@
+__pycache__/
+*.pyc
+.venv/
+.env
+.DS_Store
+.ipynb_checkpoints/
+mlruns/
+*.egg-info/
+build/
+dist/
+.vscode/
+.idea/
+
+# Don't commit the practice PDF — licensing unclear
+certified-generative-ai-engineer-associate.pdf
